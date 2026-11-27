@@ -243,9 +243,6 @@ class MritunjaiSingh:
 </picture>
 
 <br/>
-
-<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=mritunjai-prog&theme=react-dark&hide_border=true&bg_color=0d1117&color=00f7ff&line=a855f7&point=ffffff&area=true&area_color=a855f7" width="100%"/>
-
 </div>
 
 ### 🐍 Contribution Snake
@@ -258,10 +255,14 @@ class MritunjaiSingh:
 </picture>
 </div>
 
-### 🏆 Trophies
+### 🏆 Achievements
 
 <div align="center">
-<img alt="GitHub trophies" src="https://github-profile-trophy.vercel.app/?username=mritunjai-prog&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" width="100%"/>
+<img src="https://img.shields.io/badge/🥇%20Xebia-Promptathon%20Winner-f59e0b?style=for-the-badge" alt="Xebia Promptathon Winner"/>
+<img src="https://img.shields.io/badge/🏛️%20SPSU-General%20Secretary-8b5cf6?style=for-the-badge" alt="General Secretary SPSU"/>
+<img src="https://img.shields.io/badge/🎯%20XeTech%20Club-Vice%20President-0ea5e9?style=for-the-badge" alt="VP XeTech Club"/>
+<img src="https://img.shields.io/badge/📄%20DocuMind-1000%2B%20Docs%20%7C%2092%25%20Accuracy-22c55e?style=for-the-badge" alt="DocuMind impact"/>
+<img src="https://img.shields.io/badge/🎓%20MentorAid-84%25%20Accuracy%20%7C%2019%20Models-ef4444?style=for-the-badge" alt="MentorAid impact"/>
 </div>
 
 ---
