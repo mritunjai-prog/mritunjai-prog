@@ -191,7 +191,11 @@ class MritunjaiSingh:
 <img src="https://skillicons.dev/icons?i=py,java,cpp,c,js,ts" alt="Languages"/>
 
 **🧠 AI / ML & Data Science**<br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv,pandas,numpy" alt="AI and ML tools"/><br/>
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,opencv" alt="AI and ML tools"/><br/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C8CBF?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white"/>
 <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black"/>
 <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
